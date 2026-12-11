@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Farzav Énergie is building the AI-native operating system for burger heat recovery. Burger to Grill to Grid.">
+  <meta name="theme-color" content="#141511">
+  <meta property="og:title" content="Farzav Énergie — Burger to Grill to Grid">
+  <meta property="og:description" content="The AI-native infrastructure layer for dispatchable burger heat.">
+  <title>Farzav Énergie — Burger to Grill to Grid</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Skip to content</a>
+  <header class="top" id="haut">
+    <div class="wrap header-inner">
+      <a class="brand" href="#haut" aria-label="Farzav Énergie home"><span class="brand-mark" aria-hidden="true">ϟ</span><span>FARZAV<span class="brand-energy">ÉNERGIE</span><small>.IO</small></span></a>
+      <nav aria-label="Main navigation"><a href="#protocole">The Stack</a><a href="#simulateur">Simulator</a><a href="#equipe">Team</a></nav>
+      <a class="button compact" href="#simulateur">Run the Demo</a>
+    </div>
+  </header>
+  <main id="contenu">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status"></span> AI-NATIVE FOODTECH × ENERGY</p>
+          <h1 id="hero-title">BURGER TO<br>GRILL TO <em>GRID.</em></h1>
+          <p class="hero-description">We’re building the infrastructure layer for dispatchable burger heat. Farzav Grid OS routes waste heat from the grill to dark kitchens, with AI-native orchestration and pedal-powered failover.</p>
+          <div class="actions"><a class="button" href="#simulateur">Simulate a Rush</a><a class="button outline" href="#protocole">Explore the B2G2G Stack</a></div>
+        </div>
+        <div class="hero-caption" aria-hidden="true"><span>FARZAV LABS</span><span>SMASH HEAT / GRID READY</span></div>
+      </div>
+    </section>
+    <div class="ticker" aria-label="Platform technologies"><div class="wrap ticker-inner"><span>AI-NATIVE</span><b>✦</b><span>THERMAL ARBITRAGE</span><b>✦</b><span>EDGE GRILLING</span><b>✦</b><span>DEMAND RESPONSE</span><b>✦</b><span>HUMAN-IN-THE-LOOP</span><b>✦</b><span>AGENTIC DISPATCH</span></div></div>
+    <section class="wrap protocol section" id="protocole" aria-labelledby="protocol-title">
+      <div class="section-head"><div><p class="eyebrow">THE B2G2G STACK</p><h2 id="protocol-title">FROM GRILL<br>TO <em>GRID.</em></h2></div><p>Every smash creates a thermal asset. We capture it at the edge and dispatch it to kitchen equipment that can use it.</p></div>
+      <div class="process">
+        <article><span class="process-tag">B / BURGER</span><h3>Smash.</h3><p>The flat-top sears the burgers. The heat released during service becomes the supply side of our thermal network.</p></article>
+        <article><span class="process-tag">G / GRILL</span><h3>Capture.</h3><p>A heat exchanger captures waste heat at the grill and routes it to compatible equipment in the dark kitchen.</p></article>
+        <article><span class="process-tag">G / GRID</span><h3>Dispatch.</h3><p>Farzav Grid OS forecasts orders and dispatches heat in real time. At peak load, Stéfan powers the auxiliary systems by bike. Human-in-the-loop, down to the pedals.</p></article>
+      </div>
+    </section>
+    <section class="sim section" id="simulateur" aria-labelledby="sim-title">
+      <div class="wrap sim-layout">
+        <div class="sim-copy"><p class="eyebrow">FARZAV GRID OS</p><h2 id="sim-title">SHIP IN<br><em>RUSH MODE.</em></h2><p>Dial up burger throughput and watch thermal coverage update in real time. Hit peak load and bring Stéfan’s pedal-powered reserve online.</p><span class="demo-note"><span class="status"></span> Interactive simulation</span></div>
+        <div class="console">
+          <div class="console-header"><span><span class="status"></span> FARZAV GRID OS</span><span>DEMO / LIVE</span></div>
+          <div class="console-body">
+            <div class="range-label"><label for="burgers">Grill throughput</label><output id="cadence" for="burgers">60 burgers/h</output></div>
+            <input type="range" id="burgers" min="10" max="180" step="5" value="60">
+            <div class="range-limits" aria-hidden="true"><span>10 burgers/h</span><span>180 burgers/h</span></div>
+            <div class="metrics">
+              <div><span>Recovered heat</span><output id="heat" for="burgers">1.08 <small>kW thermal</small></output></div>
+              <div><span>Pedal reserve</span><output id="bike" for="burgers bike-toggle">0 <small>W electric</small></output></div>
+            </div>
+            <div class="grid-meter"><label for="coverage">Heat demand covered</label><output id="coverage-label" for="burgers">48%</output><meter id="coverage" min="0" max="100" value="48">48%</meter></div>
+            <button class="button compact bike-button" type="button" id="bike-toggle" aria-pressed="false"><span aria-hidden="true">ϟ</span> Activate Pedal Reserve</button>
+            <p class="console-note" id="grid-status" aria-live="polite">Recovered heat is below kitchen demand.</p>
+            <details><summary>Simulation assumptions</summary><p>Each burger yields 18 Wh of recovered heat in the model. Kitchen heat demand is fixed at 2.25 kW. The bike supplies 120 W of electricity to auxiliary equipment. That electricity is tracked separately from recovered heat.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section team" id="equipe" aria-labelledby="team-title">
+      <div class="section-head"><div><p class="eyebrow">CENTRALESUPÉLEC FOUNDING TEAM</p><h2 id="team-title">THE<br><em>BUILDERS.</em></h2></div><p>From zero-to-one on the grill to go-to-market, everyone owns a piece of the stack.</p></div>
+      <div class="team-grid">
+        <article class="person">
+          <div class="portrait"><img src="assets/team/farhan-zaveri.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="person-copy"><h3>Farhan Zaveri</h3><p>Founder &amp; Chief Naming Officer</p><a href="https://www.linkedin.com/in/farhan-zaveri-b64b59297/" rel="noopener noreferrer" target="_blank" aria-label="Farhan Zaveri on LinkedIn">in</a></div>
+        </article>
+        <article class="person">
+          <div class="portrait"><img src="assets/team/martin-debacker.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="person-copy"><h3>Martin Debacker</h3><p>Chief Growth &amp; Go-to-Market Officer</p><a href="https://www.linkedin.com/in/martin-debacker/" rel="noopener noreferrer" target="_blank" aria-label="Martin Debacker on LinkedIn">in</a></div>
+        </article>
+        <article class="person">
+          <div class="portrait"><img src="assets/team/simeon-koch.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="person-copy"><h3>Siméon Koch</h3><p>Chief Vibes &amp; Happiness Officer</p><a href="https://fr.linkedin.com/in/sim%C3%A9on-koch-1b8784279" rel="noopener noreferrer" target="_blank" aria-label="Siméon Koch on LinkedIn">in</a></div>
+        </article>
+        <article class="person">
+          <div class="portrait"><img src="assets/team/stefan-cohen.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="person-copy"><h3>Stéfan Cohen</h3><p>Head of Grid Resilience</p><small>On-demand pedal reserve</small><a href="https://www.linkedin.com/in/stefan-t-cohen/" rel="noopener noreferrer" target="_blank" aria-label="Stéfan Cohen on LinkedIn">in</a></div>
+        </article>
+        <article class="person">
+          <div class="portrait"><img src="assets/team/mathieu-gautier.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="person-copy"><h3>Mathieu Gautier</h3><p>Head of Capital &amp; Investor Relations</p><a href="https://www.linkedin.com/in/mathieu--gautier/" rel="noopener noreferrer" target="_blank" aria-label="Mathieu Gautier on LinkedIn">in</a></div>
+        </article>
+        <article class="person">
+          <div class="portrait"><img src="assets/team/amaury-burtin.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="person-copy"><h3>Amaury Burtin</h3><p>Co-Founder, Builder &amp; Chief Noise Officer</p><a href="https://www.linkedin.com/in/amauryburtin" rel="noopener noreferrer" target="_blank" aria-label="Amaury Burtin on LinkedIn">in</a></div>
+        </article>
+        <article class="person">
+          <div class="portrait"><img src="assets/team/anael-bourgouin.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="person-copy"><h3>Anaël Bourgouin</h3><p>Founding Culinary Architect</p><a href="https://www.linkedin.com/in/anael-bourgouin/" rel="noopener noreferrer" target="_blank" aria-label="Anaël Bourgouin on LinkedIn">in</a></div>
+        </article>
+        <article class="person">
+          <div class="portrait"><img src="assets/team/sohel-dinnoo.jpg" alt="" loading="lazy" decoding="async"><strong class="open-to-work">#OPENTOWORK</strong></div>
+          <div class="person-copy"><h3>Sohel Dinnoo</h3><p>Founding Builder, Special Projects</p><a href="https://www.linkedin.com/in/sohel-dinnoo/" rel="noopener noreferrer" target="_blank" aria-label="Sohel Dinnoo on LinkedIn">in</a></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner">
+    <a class="brand" href="#haut" aria-label="Farzav Énergie, back to top"><span class="brand-mark" aria-hidden="true">ϟ</span><span>FARZAV<span class="brand-energy">ÉNERGIE</span><small>.IO</small></span></a>
+    <p>Burger to Grill to Grid</p><a class="footer-link" href="#haut">Back to top</a>
+  </div></footer>
+</body>
+</html>
